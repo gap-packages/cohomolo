@@ -39,7 +39,7 @@ This file describes changes in the cohomolo package.
 ## 1.6.8 (2019-07-07)
 
 - Allow CC and CFLAGS to be overridden
-- Fix a bunch of compiler warning
+- Fix a bunch of compiler warnings
 - Simplify parts of the build system
 - PackageInfo.g: specify license in machine readable form
 
@@ -53,7 +53,7 @@ This file describes changes in the cohomolo package.
 
 ## 1.6.5 (2017-11-08)
 
-- Fixed a bug were using GAP in a narrow terminal could lead
+- Fixed a bug where using GAP in a narrow terminal could lead
   to a communication problem between the GAP package and the
   standalone C code.
 
